@@ -1,8 +1,6 @@
 <!-- Home.md -->
 # Pythonlings Contributor Wiki
 
-![Pythonlings logo: a blue and yellow snake holding a terminal window](https://raw.githubusercontent.com/abhiksark/pythonlings/main/docs/assets/branding/pythonlings-logo.png)
-
 Pythonlings is an open-source project for learning Python by fixing small programs and checking the result. This wiki is for people contributing curriculum, application code, tests, documentation, and community support.
 
 ## Choose a route
