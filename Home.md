@@ -1,4 +1,6 @@
 <!-- Home.md -->
+[![Pythonlings: a broken Python exercise is filled in, its I AM NOT DONE marker is removed, and its checks pass](https://raw.githubusercontent.com/abhiksark/pythonlings/dev/docs/assets/branding/pythonlings-banner.gif)](https://github.com/abhiksark/pythonlings)
+
 # Pythonlings Contributor Wiki
 
 Pythonlings is an open-source project for learning Python by fixing small programs and checking the result. This wiki is for people contributing curriculum, application code, tests, documentation, and community support.

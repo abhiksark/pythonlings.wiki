@@ -1,5 +1,5 @@
 <!-- _Sidebar.md -->
-[![Pythonlings logo: a playful blue and yellow snake curled around a terminal window](https://raw.githubusercontent.com/abhiksark/pythonlings/main/docs/assets/branding/pythonlings-logo.png)](Home)
+[![Pythonlings logo: a blue and yellow snake pointing at a terminal window](https://raw.githubusercontent.com/abhiksark/pythonlings/dev/docs/assets/branding/pythonlings-logo.png)](Home)
 
 ## Project
 
